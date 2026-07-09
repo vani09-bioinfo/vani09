@@ -1,2 +1,2 @@
 # vani09
-python and rosalind
+rosalind solutions
